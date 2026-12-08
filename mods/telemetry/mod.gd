@@ -140,7 +140,7 @@ func _close_file_if_exists() -> void:
 
 func _sample(car: Car) -> Array:
 	var pu := car.power_unit
-	var pos := car.model_positioner.global_position
+	var pos: Vector3 = car.model_positioner.global_position
 	return [
 		# Time into the lap, the clock the lap and sector times are taken from
 		_num(car.current_lap.time, 0.00001),  # time
